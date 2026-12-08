@@ -1,11 +1,11 @@
 {
-  "version": "2.20.0",
+  "version": "2.21.0",
   "notes": "",
-  "pub_date": "2026-12-07T18:24:24Z",
+  "pub_date": "2026-12-08T16:28:55Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeCtOelhxSTZ5NGVXeUZxT2l5R1pVS3Fua1FlVkE4ekVIYTNqa2hLaEJtOFV3bm4yaFpmeEVwQXRSY2pMZnNwN0VwZ0p4QmxEOUVqdC9DVUJKZG50aGVNMTBPaGN6a0FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjY3ODI5CWZpbGU6cGhvdG9ib290aF8yLjIwLjBfeDY0X2VuLVVTLm1zaS56aXAKeThGOEZnVmZ3UVV1clhpYlJlTlk3YVk2WHhvdE5TNkZMMGg4UGZmTDFsamZwWVBqUkdHNVpVWmg4amJFZ2FRMmV6TFJwODE4VTAwQnphNjU3SDVjQ0E9PQo=",
-      "url": "https://github.com/reynersubrata/photobooth-update/releases/download/v2.20.0/photobooth_2.20.0_x64_en-US.msi.zip"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeCtOelhxSTZ5NFNNRUlXdTViSkVhdGptWDVBamZ1YUdjbnQ1bGVJVVhDU1RlUmxOQWJHWTZMWWwraWJEdW1ScVpYNDAvdFdCK1FsbGtaajJCWUhyT01oeHRySEhqancwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQ3MzA0CWZpbGU6cGhvdG9ib290aF8yLjIxLjBfeDY0X2VuLVVTLm1zaS56aXAKMFNZTlJRbkxIUlVwK1Y2bWZnZ0tFRHhPOUZSeFM5UkFDRy9mczZjNlUvYjZNcGZMeHJlUUdwQTBtVVZYVHpjUGNwVHQ5dk5wQXBRb3dvZXB5RVVHQVE9PQo=",
+      "url": "https://github.com/reynersubrata/photobooth-update/releases/download/v2.21.0/photobooth_2.21.0_x64_en-US.msi.zip"
     }
   }
 }
